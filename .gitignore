@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+dist
+.env
+.env*.local
+.vercel
+.sanity
+.supabase
+.DS_Store
+tsconfig.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*

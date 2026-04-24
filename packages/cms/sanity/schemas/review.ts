@@ -1,0 +1,1 @@
+export default { name:"review", title:"Visitor Review", type:"document", fields:[{name:"name",type:"string"},{name:"avatar",type:"image"},{name:"visitDate",type:"date"},{name:"rating",type:"number"},{name:"visitorType",type:"string"},{name:"season",type:"string"},{name:"text",type:"text"}] };

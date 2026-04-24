@@ -1,0 +1,42 @@
+[
+  {
+    "elementType": "geometry",
+    "stylers": [
+      {
+        "color": "#123C2E"
+      }
+    ]
+  },
+  {
+    "elementType": "labels.text.fill",
+    "stylers": [
+      {
+        "color": "#F6F4EA"
+      }
+    ]
+  },
+  {
+    "featureType": "water",
+    "stylers": [
+      {
+        "color": "#35D1C8"
+      }
+    ]
+  },
+  {
+    "featureType": "road",
+    "stylers": [
+      {
+        "color": "#2F6B4F"
+      }
+    ]
+  },
+  {
+    "featureType": "poi.park",
+    "stylers": [
+      {
+        "color": "#0F2E24"
+      }
+    ]
+  }
+]

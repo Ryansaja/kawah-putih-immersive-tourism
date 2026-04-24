@@ -1,0 +1,1 @@
+{ "framework": "nextjs", "buildCommand": "npm run build --workspace @kawah-putih/web", "devCommand": "npm run dev --workspace @kawah-putih/web", "installCommand": "npm install", "outputDirectory": "apps/web/.next" }

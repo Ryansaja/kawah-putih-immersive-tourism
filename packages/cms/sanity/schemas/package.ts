@@ -1,0 +1,1 @@
+export default { name:"travelPackage", title:"Travel Package", type:"document", fields:[{name:"name",type:"string"},{name:"price",type:"number"},{name:"duration",type:"string"},{name:"groupSize",type:"string"},{name:"inclusions",type:"array",of:[{type:"string"}]}] };

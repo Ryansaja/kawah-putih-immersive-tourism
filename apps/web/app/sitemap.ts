@@ -1,0 +1,1 @@
+import type { MetadataRoute } from "next"; export default function sitemap(): MetadataRoute.Sitemap { const base=process.env.NEXT_PUBLIC_SITE_URL||"https://kawahputih.travel"; return ["id","en","zh","ja"].map(locale=>({ url:`${base}/${locale}`, lastModified:new Date(), changeFrequency:"weekly", priority:locale==="id"?1:.9 })); }

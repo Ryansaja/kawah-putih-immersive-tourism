@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  :root { --background: 42 37% 97%; --foreground: 156 50% 7%; --card: 0 0% 100%; --muted: 170 18% 91%; --muted-foreground: 172 8% 42%; --border: 168 14% 84%; }
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; }
+  body { @apply bg-crater-white text-crater-obsidian antialiased; }
+  ::selection { @apply bg-crater-turquoise text-crater-obsidian; }
+}
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .section-pad { @apply py-20 md:py-28; }
+  .glass { @apply border border-white/20 bg-white/10 backdrop-blur-xl; }
+  .fog-layer { background: radial-gradient(circle at 20% 50%, rgba(255,255,255,.55), transparent 22rem), radial-gradient(circle at 70% 40%, rgba(183,196,196,.38), transparent 26rem); filter: blur(18px); }
+}
