@@ -4,11 +4,11 @@ World-class immersive tourist destination landing page for Kawah Putih, Ciwidey,
 
 ## Ringkasan ID
 
-Project ini membangun landing page sinematik untuk Kawah Putih dengan storytelling kabut, danau belerang turkuois, panduan tiket, rute, paket wisata, ulasan, blog, PWA, SEO, dan integrasi booking WhatsApp.
+Project ini membangun landing page sinematik untuk memperkenalkan dan mempromosikan wisata Kawah Putih: storytelling kabut, danau belerang turkuois, panduan tiket, rute, referensi itinerary, ulasan, blog, PWA, SEO, dan tombol simpan lokasi.
 
 ## EN Summary
 
-This project delivers a cinematic tourism landing page for Kawah Putih with mist storytelling, turquoise sulfuric lake visuals, ticket guide, route planning, travel packages, reviews, blog, PWA, SEO, and WhatsApp booking integration.
+This project delivers a cinematic tourism landing page for introducing and promoting Kawah Putih: mist storytelling, turquoise sulfuric lake visuals, ticket guide, route planning, suggested itineraries, reviews, blog, PWA, SEO, and save-location actions.
 
 ## Stack
 
